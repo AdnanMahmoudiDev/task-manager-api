@@ -41,7 +41,7 @@ This project demonstrates full **CRUD operations**, proper HTTP status codes, an
 
 ---
 
-## 🔌 API Endpoints
+##  API Endpoints
 
 ### Get all tasks
 
